@@ -2,6 +2,11 @@
 
 This is a learning project where I implemented an HTTP server in Go without using the standard `net/http` library. The goal was to understand how web servers work at a low level by building everything from TCP socket connections up to a fully functional HTTP server.
 
+<div align="center">
+  <img src="static/static_page.png" alt="HTTP Server Web Interface" width="800"/>
+  <p><em>Web interface showing the server's capabilities and available endpoints</em></p>
+</div>
+
 ## Why This Project?
 
 I wanted to really understand how HTTP works under the hood. Instead of just using existing libraries, I decided to implement the entire HTTP protocol myself. This helped me learn about:
